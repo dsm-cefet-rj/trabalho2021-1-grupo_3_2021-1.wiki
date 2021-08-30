@@ -1,5 +1,5 @@
 # Orçamento
-![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_3_2021-1/blob/gerencia/Custos/Screenshot_1.png)
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_3_2021-1/blob/gerencia/Custos/Screenshot_2.png)
 
 # Padrões de qualidade:
 * A arquitetura do código deve possuir um código limpo para o maior entendimento de todos, e assim, facilitar para futuras atualizações ou bugs. O atendimento deve ser rápido, eficiente e simples, portanto a aplicação deve ser construída visando esses padrões. As entregas devem ser feitas toda quinta-feira, a fim de seguir o cronograma e conseguir finalizar as tarefas nas datas esperadas. 

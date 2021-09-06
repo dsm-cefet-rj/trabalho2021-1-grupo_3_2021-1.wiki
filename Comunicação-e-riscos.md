@@ -5,3 +5,13 @@
 
 ## Esquema de comunicação
 ![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_3_2021-1/blob/gerencia/Comunica%C3%A7%C3%A3o%20e%20riscos/Screenshot_4.png)
+
+# Riscos
+## EAR
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_3_2021-1/blob/gerencia/Comunica%C3%A7%C3%A3o%20e%20riscos/Screenshot_1.png)
+## Impacto
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_3_2021-1/blob/gerencia/Comunica%C3%A7%C3%A3o%20e%20riscos/Screenshot_2.png)
+## Análise Qualitativa dos Riscos
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_3_2021-1/blob/gerencia/Comunica%C3%A7%C3%A3o%20e%20riscos/Screenshot_3.png)
+## Análise Quantitativa dos Riscos
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_3_2021-1/blob/gerencia/Comunica%C3%A7%C3%A3o%20e%20riscos/Screenshot_5.png)

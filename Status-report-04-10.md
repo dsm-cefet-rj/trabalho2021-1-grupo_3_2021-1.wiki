@@ -5,5 +5,6 @@
 # Change request(CR)
 ![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_3_2021-1/blob/gerencia/Status%20do%20report/CR.png)
 # Report qualidade
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_3_2021-1/blob/gerencia/Status%20do%20report/unknown.png)
 # Report comunicação
 ![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_3_2021-1/blob/gerencia/Status%20do%20report/report%20comunicacao.png)

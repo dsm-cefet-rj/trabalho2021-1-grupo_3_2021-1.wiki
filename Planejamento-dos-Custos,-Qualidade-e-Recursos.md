@@ -9,8 +9,6 @@
 * O software deve possuir uma interface simples e de fácil uso, para que os usuários possam se adaptar com as funcionalidades de forma rápida.
 * Todas entregas realizadas, entregues e corretas.
 * A cada duas semanas a realização de uma verificação de qualidade, para a confirmação dos padrões de qualidade, possíveis problemas e entregas
-* Confirmação de que as ferramentas oferecidas na plataforma estarão funcionando com 100% de segurança, para evitar possíveis acidentes com os usuários.
-* Suporte da plataforma deverá funcionar de forma eficiente e rápida
 * Segurança garantida para os dados pessoais dos usuários
 
 ### Ferramentas:
